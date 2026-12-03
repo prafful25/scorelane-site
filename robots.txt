@@ -1,0 +1,3 @@
+# Preview build: crawling disabled. Set PREVIEW_NOINDEX=false in site.config.mjs at launch.
+User-agent: *
+Disallow: /
